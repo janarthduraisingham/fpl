@@ -1,0 +1,144 @@
+# GW 13 {.unnumbered}
+
+Same drill.
+
+## Ranking players by SMA(4) and EWMAC(0.5, 0.25)
+Let's get the players with the highest simple moving 4 week average, and consider buying those with large EWMAC(0.5, 0.25).
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+r = ewmac_all(gw=12)
+print(r.head(20).to_string(index=False))
+```
+
+Removing anyone with a negative EWMAC(0.5, 0.25)...
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['ewmac_0.5_0.25']>=0].head(20).to_string(index=False))
+```
+
+Now we'll look at our team
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['second_name'].isin(['Verbruggen',
+'Konsa Ngoyo',
+'van Hecke',
+'dos Santos Magalhães',
+'De Cuyper',
+'McGinn',
+'Rice',
+'Manzambi',
+'Wirtz',
+'Jackson',
+'Leno',
+'de Lima Barbosa',
+'Damsgaard',
+'Kostoulas',
+'Mitchell'])].to_string(index=False))
+```
+
+## Transfers
+
+I think McGinn or Rice need to go. Alysson looks good.
+
+### McGinn
+
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=45, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Rice
+
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=13, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Alysson
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=52, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+Too much of a spike for my liking. Let's look at Szoboszlai and Barry.
+
+### Szoboszlai
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=368, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+Looks good.
+
+### Barry
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=249, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+Barry is too much of a spike. 
+
+### Hill
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=60, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### van den Berg
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=85, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Havertz
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=26, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Tavernier
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=68, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+None looking too consistent. Feeling most assured by Szoboszlai.
+
+### Summary
+
+- Sell McGinn for 5.5 and buy Szoboszlai for 6.8
+
+Net cashflow of negative 1.8 for 1 transfer, more expensive than I'd like.
