@@ -18,6 +18,7 @@ book:
     - gw11.qmd
     - gw12.qmd
     - gw13.qmd
+    - gw14.qmd
 
 bibliography: references.bib
 
