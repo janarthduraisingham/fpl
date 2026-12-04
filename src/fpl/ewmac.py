@@ -105,4 +105,4 @@ def ewmac_all(gw):
 
 if __name__ == '__main__':
     #print(ewmac_df'])
-    ewmac_all(gw=7)
+    ewmac_all(gw=13)
