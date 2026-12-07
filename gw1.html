@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-39cbe70d8ad49dd0f8de25287be8b35c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-fd437c11ef914449285a5c26e0daa494.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -195,6 +195,12 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">GW 14</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./gw15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">GW 15</span></a>
+  </div>
+</li>
     </ul>
     </div>
 </nav>
@@ -252,7 +258,7 @@ ul.task-list li input[type="checkbox"] {
 <p>First, a look at the data we have available from the FPL API.</p>
 <section id="players" class="level3">
 <h3 class="anchored" data-anchor-id="players">Players</h3>
-<div id="8ac35641" class="cell" data-execution_count="1">
+<div id="0e238dfd" class="cell" data-execution_count="1">
 <div class="cell-output cell-output-display" data-execution_count="1">
 <div>
 
@@ -273,10 +279,10 @@ ul.task-list li input[type="checkbox"] {
 <td>337</td>
 <td>Brenden</td>
 <td>Aaronson</td>
-<td>52</td>
+<td>51</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">584</th>
+<th data-quarto-table-cell-role="th">585</th>
 <td>477</td>
 <td>Zach</td>
 <td>Abbott</td>
@@ -304,14 +310,14 @@ ul.task-list li input[type="checkbox"] {
 <td>50</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">603</th>
+<th data-quarto-table-cell-role="th">605</th>
 <td>147</td>
 <td>Tosin</td>
 <td>Adarabioyo</td>
 <td>43</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">661</th>
+<th data-quarto-table-cell-role="th">663</th>
 <td>546</td>
 <td>Simon</td>
 <td>Adingra</td>
@@ -329,7 +335,7 @@ ul.task-list li input[type="checkbox"] {
 <td>650</td>
 <td>David</td>
 <td>Affengruber</td>
-<td>45</td>
+<td>44</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">266</th>
@@ -347,7 +353,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="teams" class="level3">
 <h3 class="anchored" data-anchor-id="teams">Teams</h3>
-<div id="c71ac9bc" class="cell" data-execution_count="2">
+<div id="84cd4b59" class="cell" data-execution_count="2">
 <div class="cell-output cell-output-display" data-execution_count="2">
 <div>
 
@@ -375,14 +381,14 @@ ul.task-list li input[type="checkbox"] {
 <td>Aston Villa</td>
 <td>0</td>
 <td>0</td>
-<td>12</td>
+<td>11</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">2</th>
 <td>Bournemouth</td>
 <td>0</td>
 <td>0</td>
-<td>5</td>
+<td>8</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">3</th>
@@ -403,7 +409,7 @@ ul.task-list li input[type="checkbox"] {
 <td>Chelsea</td>
 <td>0</td>
 <td>0</td>
-<td>9</td>
+<td>7</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">6</th>
@@ -442,7 +448,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="positions" class="level3">
 <h3 class="anchored" data-anchor-id="positions">Positions</h3>
-<div id="c0213852" class="cell" data-execution_count="3">
+<div id="88cc9bdf" class="cell" data-execution_count="3">
 <div class="cell-output cell-output-display" data-execution_count="3">
 <div>
 
@@ -491,7 +497,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="combined-data" class="level3">
 <h3 class="anchored" data-anchor-id="combined-data">Combined data</h3>
 <p>We’ll need to combine this data to make use of it, and also declutter what I won’t be using. To keep things simple, I’ll only be using historical points scored to decide how to change my squad.</p>
-<div id="1d328cd9" class="cell" data-execution_count="4">
+<div id="fa4169ad" class="cell" data-execution_count="4">
 <div class="cell-output cell-output-display" data-execution_count="4">
 <div>
 
@@ -511,14 +517,14 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">496</th>
+<th data-quarto-table-cell-role="th">497</th>
 <td>411</td>
 <td>Erling</td>
 <td>Haaland</td>
 <td>Man City</td>
 <td>Forward</td>
-<td>157</td>
-<td>89</td>
+<td>158</td>
+<td>95</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">128</th>
@@ -527,48 +533,8 @@ ul.task-list li input[type="checkbox"] {
 <td>De Cuyper</td>
 <td>Brighton</td>
 <td>Defender</td>
-<td>56</td>
-<td>83</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">137</th>
-<td>124</td>
-<td>Pascal</td>
-<td>Groß</td>
-<td>Brighton</td>
-<td>Midfielder</td>
-<td>64</td>
-<td>79</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">77</th>
-<td>68</td>
-<td>Marcus</td>
-<td>Tavernier</td>
-<td>Bournemouth</td>
-<td>Midfielder</td>
-<td>69</td>
-<td>77</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">451</th>
-<td>366</td>
-<td>Florian</td>
-<td>Wirtz</td>
-<td>Liverpool</td>
-<td>Midfielder</td>
-<td>78</td>
-<td>77</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">88</th>
-<td>79</td>
-<td>Francisco Evanilson</td>
-<td>de Lima Barbosa</td>
-<td>Bournemouth</td>
-<td>Forward</td>
-<td>67</td>
-<td>76</td>
+<td>57</td>
+<td>89</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">152</th>
@@ -578,19 +544,29 @@ ul.task-list li input[type="checkbox"] {
 <td>Brighton</td>
 <td>Defender</td>
 <td>54</td>
-<td>76</td>
+<td>85</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">549</th>
-<td>453</td>
-<td>Harvey</td>
-<td>Barnes</td>
-<td>Newcastle</td>
+<th data-quarto-table-cell-role="th">137</th>
+<td>124</td>
+<td>Pascal</td>
+<td>Groß</td>
+<td>Brighton</td>
 <td>Midfielder</td>
-<td>62</td>
-<td>75</td>
+<td>64</td>
+<td>82</td>
 </tr>
 <tr class="odd">
+<th data-quarto-table-cell-role="th">3</th>
+<td>4</td>
+<td>Gabriel</td>
+<td>dos Santos Magalhães</td>
+<td>Arsenal</td>
+<td>Defender</td>
+<td>82</td>
+<td>80</td>
+</tr>
+<tr class="even">
 <th data-quarto-table-cell-role="th">124</th>
 <td>109</td>
 <td>Bart</td>
@@ -598,99 +574,79 @@ ul.task-list li input[type="checkbox"] {
 <td>Brighton</td>
 <td>Goalkeeper</td>
 <td>48</td>
-<td>71</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">3</th>
-<td>4</td>
-<td>Gabriel</td>
-<td>dos Santos Magalhães</td>
-<td>Arsenal</td>
-<td>Defender</td>
-<td>81</td>
-<td>70</td>
+<td>80</td>
 </tr>
 <tr class="odd">
+<th data-quarto-table-cell-role="th">77</th>
+<td>68</td>
+<td>Marcus</td>
+<td>Tavernier</td>
+<td>Bournemouth</td>
+<td>Midfielder</td>
+<td>70</td>
+<td>79</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">451</th>
+<td>366</td>
+<td>Florian</td>
+<td>Wirtz</td>
+<td>Liverpool</td>
+<td>Midfielder</td>
+<td>80</td>
+<td>79</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">88</th>
+<td>79</td>
+<td>Francisco Evanilson</td>
+<td>de Lima Barbosa</td>
+<td>Bournemouth</td>
+<td>Forward</td>
+<td>68</td>
+<td>78</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">550</th>
+<td>453</td>
+<td>Harvey</td>
+<td>Barnes</td>
+<td>Newcastle</td>
+<td>Midfielder</td>
+<td>64</td>
+<td>77</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">356</th>
+<td>572</td>
+<td>Konstantinos</td>
+<td>Tzolakis</td>
+<td>Hull City</td>
+<td>Goalkeeper</td>
+<td>47</td>
+<td>74</td>
+</tr>
+<tr class="even">
 <th data-quarto-table-cell-role="th">464</th>
 <td>379</td>
 <td>Alexander</td>
 <td>Isak</td>
 <td>Liverpool</td>
 <td>Forward</td>
-<td>95</td>
-<td>70</td>
+<td>94</td>
+<td>72</td>
 </tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">602</th>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">604</th>
 <td>112</td>
 <td>Jan Paul</td>
 <td>van Hecke</td>
 <td>Spurs</td>
 <td>Defender</td>
 <td>53</td>
-<td>70</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">348</th>
-<td>295</td>
-<td>Oli</td>
-<td>McBurnie</td>
-<td>Hull City</td>
-<td>Forward</td>
-<td>56</td>
-<td>69</td>
+<td>72</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">69</th>
-<td>60</td>
-<td>James</td>
-<td>Hill</td>
-<td>Bournemouth</td>
-<td>Defender</td>
-<td>58</td>
-<td>68</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">408</th>
-<td>330</td>
-<td>Jayden</td>
-<td>Bogle</td>
-<td>Leeds</td>
-<td>Defender</td>
-<td>49</td>
-<td>67</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">412</th>
-<td>334</td>
-<td>Tarik</td>
-<td>Muharemović</td>
-<td>Leeds</td>
-<td>Defender</td>
-<td>53</td>
-<td>67</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">0</th>
-<td>1</td>
-<td>David</td>
-<td>Raya Martín</td>
-<td>Arsenal</td>
-<td>Goalkeeper</td>
-<td>62</td>
-<td>65</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">100</th>
-<td>87</td>
-<td>Kristoffer</td>
-<td>Ajer</td>
-<td>Brentford</td>
-<td>Defender</td>
-<td>46</td>
-<td>64</td>
-</tr>
-<tr class="odd">
 <th data-quarto-table-cell-role="th">292</th>
 <td>249</td>
 <td>Thierno</td>
@@ -698,17 +654,67 @@ ul.task-list li input[type="checkbox"] {
 <td>Everton</td>
 <td>Forward</td>
 <td>57</td>
-<td>64</td>
+<td>72</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">412</th>
+<td>334</td>
+<td>Tarik</td>
+<td>Muharemović</td>
+<td>Leeds</td>
+<td>Defender</td>
+<td>53</td>
+<td>71</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">427</th>
-<td>385</td>
-<td>James</td>
-<td>Trafford</td>
+<th data-quarto-table-cell-role="th">423</th>
+<td>346</td>
+<td>Dominic</td>
+<td>Calvert-Lewin</td>
 <td>Leeds</td>
-<td>Goalkeeper</td>
+<td>Forward</td>
+<td>63</td>
+<td>70</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">212</th>
+<td>183</td>
+<td>Jack</td>
+<td>Rudoni</td>
+<td>Coventry City</td>
+<td>Midfielder</td>
 <td>51</td>
-<td>64</td>
+<td>69</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">282</th>
+<td>236</td>
+<td>Kiernan</td>
+<td>Dewsbury-Hall</td>
+<td>Everton</td>
+<td>Midfielder</td>
+<td>67</td>
+<td>69</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">69</th>
+<td>60</td>
+<td>James</td>
+<td>Hill</td>
+<td>Bournemouth</td>
+<td>Defender</td>
+<td>58</td>
+<td>69</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">408</th>
+<td>330</td>
+<td>Jayden</td>
+<td>Bogle</td>
+<td>Leeds</td>
+<td>Defender</td>
+<td>49</td>
+<td>69</td>
 </tr>
 </tbody>
 </table>
@@ -721,7 +727,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="prior-season-data" class="level2">
 <h2 class="anchored" data-anchor-id="prior-season-data">Prior Season Data</h2>
 <p>The ‘total_points’ column will update each week. What I need for my initial squad selection are players’ total points from the last 2 seasons.</p>
-<div id="54f779f4" class="cell" data-execution_count="5">
+<div id="425fd6c6" class="cell" data-execution_count="5">
 <div class="cell-output cell-output-display" data-execution_count="5">
 <div>
 
@@ -776,9 +782,9 @@ ul.task-list li input[type="checkbox"] {
 <td>Gabriel</td>
 <td>dos Santos Magalhães</td>
 <td>Defender</td>
-<td>81</td>
+<td>82</td>
 <td>326</td>
-<td>4.024691</td>
+<td>3.975610</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">4</th>
@@ -806,9 +812,9 @@ ul.task-list li input[type="checkbox"] {
 <td>Myles</td>
 <td>Lewis-Skelly</td>
 <td>Midfielder</td>
-<td>53</td>
+<td>52</td>
 <td>66</td>
-<td>1.245283</td>
+<td>1.269231</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">7</th>
@@ -950,7 +956,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="the-initial-squad" class="level2">
 <h2 class="anchored" data-anchor-id="the-initial-squad">The Initial Squad</h2>
 <p>Before I choose which players I want, how do I choose how many of each position I want, subject to the maximum constraints? I’ll decide based on the average points scored for each position, over the last season:</p>
-<div id="337cd5e4" class="cell" data-execution_count="6">
+<div id="3ced64f3" class="cell" data-execution_count="6">
 <div class="cell-output cell-output-stdout">
 <pre><code>Mean Goalkeeper Points over last season: 72
 Mean Defender Points over last season: 74
@@ -958,7 +964,7 @@ Mean Midfielder Points over last season: 70
 Mean Forward Points over last season: 70
 Mean Goalkeeper cost: 4.7
 Mean Defender cost: 4.8
-Mean Midfielder cost: 5.6
+Mean Midfielder cost: 5.5
 Mean Forward cost: 6.0</code></pre>
 </div>
 </div>
@@ -967,7 +973,7 @@ Mean Forward cost: 6.0</code></pre>
 <p>As we only have current cost, which is a dynamic field, the tables below are likely to show different players than the ones I chose at the time of writing. But, the logic is the same.</p>
 <section id="goalkeepers" class="level3">
 <h3 class="anchored" data-anchor-id="goalkeepers">Goalkeepers</h3>
-<div id="990a4fb8" class="cell" data-execution_count="7">
+<div id="f9b3ee9a" class="cell" data-execution_count="7">
 <div class="cell-output cell-output-display" data-execution_count="7">
 <div>
 
@@ -1017,14 +1023,14 @@ Mean Forward cost: 6.0</code></pre>
 <td>5.266667</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">574</th>
+<th data-quarto-table-cell-role="th">575</th>
 <td>467</td>
 <td>Matz</td>
 <td>Sels</td>
 <td>Goalkeeper</td>
-<td>50</td>
+<td>49</td>
 <td>255</td>
-<td>5.100000</td>
+<td>5.204082</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">0</th>
@@ -1067,7 +1073,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.714286</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">539</th>
+<th data-quarto-table-cell-role="th">540</th>
 <td>442</td>
 <td>Nick</td>
 <td>Pope</td>
@@ -1096,7 +1102,7 @@ Mean Forward cost: 6.0</code></pre>
 </section>
 <section id="defenders" class="level3">
 <h3 class="anchored" data-anchor-id="defenders">Defenders</h3>
-<div id="48e1854e" class="cell" data-execution_count="8">
+<div id="a3b49d33" class="cell" data-execution_count="8">
 <div class="cell-output cell-output-display" data-execution_count="8">
 <div>
 
@@ -1126,7 +1132,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>6.000000</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">573</th>
+<th data-quarto-table-cell-role="th">574</th>
 <td>201</td>
 <td>Daniel</td>
 <td>Muñoz Mejía</td>
@@ -1136,7 +1142,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>5.346154</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">476</th>
+<th data-quarto-table-cell-role="th">477</th>
 <td>388</td>
 <td>Marc</td>
 <td>Guéhi</td>
@@ -1146,7 +1152,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>5.000000</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">576</th>
+<th data-quarto-table-cell-role="th">577</th>
 <td>469</td>
 <td>Neco</td>
 <td>Williams</td>
@@ -1166,7 +1172,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.892308</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">578</th>
+<th data-quarto-table-cell-role="th">579</th>
 <td>471</td>
 <td>Nikola</td>
 <td>Milenković</td>
@@ -1186,7 +1192,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.800000</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">580</th>
+<th data-quarto-table-cell-role="th">581</th>
 <td>473</td>
 <td>Ola</td>
 <td>Aina</td>
@@ -1246,7 +1252,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.488372</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">602</th>
+<th data-quarto-table-cell-role="th">604</th>
 <td>112</td>
 <td>Jan Paul</td>
 <td>van Hecke</td>
@@ -1256,7 +1262,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.433962</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">513</th>
+<th data-quarto-table-cell-role="th">514</th>
 <td>417</td>
 <td>Diogo</td>
 <td>Dalot Teixeira</td>
@@ -1266,7 +1272,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.382979</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">545</th>
+<th data-quarto-table-cell-role="th">546</th>
 <td>448</td>
 <td>Dan</td>
 <td>Burn</td>
@@ -1286,7 +1292,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.229167</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">479</th>
+<th data-quarto-table-cell-role="th">480</th>
 <td>391</td>
 <td>Joško</td>
 <td>Gvardiol</td>
@@ -1325,7 +1331,7 @@ Mean Forward cost: 6.0</code></pre>
 </section>
 <section id="midfielders" class="level3">
 <h3 class="anchored" data-anchor-id="midfielders">Midfielders</h3>
-<div id="6997b0ca" class="cell" data-execution_count="9">
+<div id="64aedce7" class="cell" data-execution_count="9">
 <div class="cell-output cell-output-display" data-execution_count="9">
 <div>
 
@@ -1345,7 +1351,7 @@ Mean Forward cost: 6.0</code></pre>
 </thead>
 <tbody>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">523</th>
+<th data-quarto-table-cell-role="th">524</th>
 <td>427</td>
 <td>Bryan</td>
 <td>Mbeumo</td>
@@ -1375,7 +1381,17 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.692308</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">497</th>
+<th data-quarto-table-cell-role="th">106</th>
+<td>94</td>
+<td>Kevin</td>
+<td>Schade</td>
+<td>Midfielder</td>
+<td>59</td>
+<td>274</td>
+<td>4.644068</td>
+</tr>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">498</th>
 <td>481</td>
 <td>Elliot</td>
 <td>Anderson</td>
@@ -1384,18 +1400,8 @@ Mean Forward cost: 6.0</code></pre>
 <td>287</td>
 <td>4.629032</td>
 </tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">106</th>
-<td>94</td>
-<td>Kevin</td>
-<td>Schade</td>
-<td>Midfielder</td>
-<td>60</td>
-<td>274</td>
-<td>4.566667</td>
-</tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">485</th>
+<th data-quarto-table-cell-role="th">486</th>
 <td>397</td>
 <td>Antoine</td>
 <td>Semenyo</td>
@@ -1410,12 +1416,12 @@ Mean Forward cost: 6.0</code></pre>
 <td>Dominik</td>
 <td>Szoboszlai</td>
 <td>Midfielder</td>
-<td>68</td>
+<td>69</td>
 <td>303</td>
-<td>4.455882</td>
+<td>4.391304</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">587</th>
+<th data-quarto-table-cell-role="th">588</th>
 <td>480</td>
 <td>Morgan</td>
 <td>Gibbs-White</td>
@@ -1435,7 +1441,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.313433</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">471</th>
+<th data-quarto-table-cell-role="th">472</th>
 <td>155</td>
 <td>Enzo</td>
 <td>Fernández</td>
@@ -1465,7 +1471,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.259259</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">472</th>
+<th data-quarto-table-cell-role="th">473</th>
 <td>237</td>
 <td>Iliman</td>
 <td>Ndiaye</td>
@@ -1495,7 +1501,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.202703</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">524</th>
+<th data-quarto-table-cell-role="th">525</th>
 <td>428</td>
 <td>Matheus</td>
 <td>Santos Carneiro da Cunha</td>
@@ -1505,7 +1511,17 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.168831</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">636</th>
+<th data-quarto-table-cell-role="th">162</th>
+<td>40</td>
+<td>Morgan</td>
+<td>Rogers</td>
+<td>Midfielder</td>
+<td>80</td>
+<td>330</td>
+<td>4.125000</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">638</th>
 <td>525</td>
 <td>Mateus</td>
 <td>Fernandes</td>
@@ -1514,8 +1530,8 @@ Mean Forward cost: 6.0</code></pre>
 <td>230</td>
 <td>4.107143</td>
 </tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">552</th>
+<tr class="odd">
+<th data-quarto-table-cell-role="th">553</th>
 <td>457</td>
 <td>Jacob</td>
 <td>Murphy</td>
@@ -1523,16 +1539,6 @@ Mean Forward cost: 6.0</code></pre>
 <td>59</td>
 <td>241</td>
 <td>4.084746</td>
-</tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">162</th>
-<td>40</td>
-<td>Morgan</td>
-<td>Rogers</td>
-<td>Midfielder</td>
-<td>81</td>
-<td>330</td>
-<td>4.074074</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">456</th>
@@ -1554,7 +1560,7 @@ Mean Forward cost: 6.0</code></pre>
 </section>
 <section id="forwards" class="level3">
 <h3 class="anchored" data-anchor-id="forwards">Forwards</h3>
-<div id="b4fa8d13" class="cell" data-execution_count="10">
+<div id="ec4effa2" class="cell" data-execution_count="10">
 <div class="cell-output cell-output-display" data-execution_count="10">
 <div>
 
@@ -1594,7 +1600,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>4.403509</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">596</th>
+<th data-quarto-table-cell-role="th">597</th>
 <td>490</td>
 <td>Chris</td>
 <td>Wood</td>
@@ -1634,7 +1640,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>3.728814</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">559</th>
+<th data-quarto-table-cell-role="th">560</th>
 <td>464</td>
 <td>Yoane</td>
 <td>Wissa</td>
@@ -1649,9 +1655,9 @@ Mean Forward cost: 6.0</code></pre>
 <td>Francisco Evanilson</td>
 <td>de Lima Barbosa</td>
 <td>Forward</td>
-<td>67</td>
+<td>68</td>
 <td>243</td>
-<td>3.626866</td>
+<td>3.573529</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">291</th>
@@ -1674,17 +1680,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>3.500000</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">423</th>
-<td>346</td>
-<td>Dominic</td>
-<td>Calvert-Lewin</td>
-<td>Forward</td>
-<td>61</td>
-<td>205</td>
-<td>3.360656</td>
-</tr>
-<tr class="even">
-<th data-quarto-table-cell-role="th">572</th>
+<th data-quarto-table-cell-role="th">573</th>
 <td>167</td>
 <td>Liam</td>
 <td>Delap</td>
@@ -1693,28 +1689,38 @@ Mean Forward cost: 6.0</code></pre>
 <td>177</td>
 <td>3.339623</td>
 </tr>
-<tr class="odd">
-<th data-quarto-table-cell-role="th">496</th>
-<td>411</td>
-<td>Erling</td>
-<td>Haaland</td>
-<td>Forward</td>
-<td>157</td>
-<td>420</td>
-<td>2.675159</td>
-</tr>
 <tr class="even">
+<th data-quarto-table-cell-role="th">423</th>
+<td>346</td>
+<td>Dominic</td>
+<td>Calvert-Lewin</td>
+<td>Forward</td>
+<td>63</td>
+<td>205</td>
+<td>3.253968</td>
+</tr>
+<tr class="odd">
 <th data-quarto-table-cell-role="th">464</th>
 <td>379</td>
 <td>Alexander</td>
 <td>Isak</td>
 <td>Forward</td>
-<td>95</td>
+<td>94</td>
 <td>252</td>
-<td>2.652632</td>
+<td>2.680851</td>
+</tr>
+<tr class="even">
+<th data-quarto-table-cell-role="th">497</th>
+<td>411</td>
+<td>Erling</td>
+<td>Haaland</td>
+<td>Forward</td>
+<td>158</td>
+<td>420</td>
+<td>2.658228</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">638</th>
+<th data-quarto-table-cell-role="th">640</th>
 <td>527</td>
 <td>Richarlison</td>
 <td>de Andrade</td>
@@ -1724,7 +1730,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>2.610169</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">637</th>
+<th data-quarto-table-cell-role="th">639</th>
 <td>526</td>
 <td>Dominic</td>
 <td>Solanke-Mitchell</td>
@@ -1754,7 +1760,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>2.301887</td>
 </tr>
 <tr class="odd">
-<th data-quarto-table-cell-role="th">597</th>
+<th data-quarto-table-cell-role="th">598</th>
 <td>491</td>
 <td>Igor Jesus</td>
 <td>Maciel da Cruz</td>
@@ -1764,7 +1770,7 @@ Mean Forward cost: 6.0</code></pre>
 <td>2.035714</td>
 </tr>
 <tr class="even">
-<th data-quarto-table-cell-role="th">536</th>
+<th data-quarto-table-cell-role="th">537</th>
 <td>440</td>
 <td>Joshua</td>
 <td>Zirkzee</td>
