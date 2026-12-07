@@ -42,7 +42,7 @@ print(r[r['second_name'].isin(['Verbruggen',
 'Mitchell'])].to_string(index=False))
 ```
 
-## Transfers TBC
+## Transfers
 
 I think one of Rice, Kostoulas, Mitchell need to go.
 
