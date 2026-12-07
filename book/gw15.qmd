@@ -1,0 +1,103 @@
+# GW 15 {.unnumbered}
+
+Same drill.
+
+## Ranking players by SMA(4) and EWMAC(0.5, 0.25)
+Let's get the players with the highest simple moving 4 week average, and consider buying those with large EWMAC(0.5, 0.25).
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+r = ewmac_all(gw=14)
+print(r.head(20).to_string(index=False))
+```
+
+Removing anyone with a negative EWMAC(0.5, 0.25)...
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['ewmac_0.5_0.25']>=0].head(20).to_string(index=False))
+```
+
+Now we'll look at our team
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['second_name'].isin(['Verbruggen',
+'Konsa Ngoyo',
+'van Hecke',
+'dos Santos Magalhães',
+'De Cuyper',
+'Szoboszlai',
+'Rice',
+'Manzambi',
+'Wirtz',
+'Jackson',
+'Leno',
+'de Lima Barbosa',
+'Damsgaard',
+'Kostoulas',
+'Hill'])].to_string(index=False))
+```
+
+## Transfers
+
+Kostoulas needs to go.
+
+### Kostoulas
+
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=138, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+Looking at McBurnie, Hill
+
+### McBurnie
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=295, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Calvert-Lewin
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=346, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Barnes
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=453, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### McBurnie
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=295, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+Happy to sell Kostoulas for Calvert-Lewin
+
+### Summary
+
+- Sell Kostoulas for 5.5 and buy Calvert-Lewin 6.3
+
+Net cashflow of negative 1.3 for 1 transfer, more expensive than I'd like.
