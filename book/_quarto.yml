@@ -20,6 +20,7 @@ book:
     - gw13.qmd
     - gw14.qmd
     - gw15.qmd
+    - gw16.qmd
 
 bibliography: references.bib
 
