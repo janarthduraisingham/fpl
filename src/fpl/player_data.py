@@ -154,5 +154,6 @@ def initial_squad_tracker():
 
 if __name__ == '__main__':
      print("running...")
-     print(initial_squad_tracker())
+     x = player_points()
+     print(x.loc[x['PID']==95][['PID', 'position_name', 'second_name', 'team_name']])
      print("complete")

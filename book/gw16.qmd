@@ -1,0 +1,81 @@
+# GW 16 {.unnumbered}
+
+Same drill.
+
+## Ranking players by SMA(4) and EWMAC(0.5, 0.25)
+Let's get the players with the highest simple moving 4 week average, and consider buying those with large EWMAC(0.5, 0.25).
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+r = ewmac_all(gw=15)
+print(r.head(20).to_string(index=False))
+```
+
+Removing anyone with a negative EWMAC(0.5, 0.25)...
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['ewmac_0.5_0.25']>=0].head(20).to_string(index=False))
+```
+
+Now we'll look at our team
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['second_name'].isin(['Verbruggen',
+'Konsa Ngoyo',
+'van Hecke',
+'dos Santos Magalhães',
+'De Cuyper',
+'Szoboszlai',
+'Rice',
+'Manzambi',
+'Wirtz',
+'Jackson',
+'Leno',
+'de Lima Barbosa',
+'Damsgaard',
+'Calvert-Lewin',
+'Hill'])].to_string(index=False))
+```
+
+## Transfers
+
+I was looking to get rid of Konsa but no good defenders to bring in. Rice for Neto or Ouattara?
+
+### Rice
+
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=13, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Neto
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=156, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Ouattara
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=95, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Summary
+
+- Sell Rice for 7.4 and buy Ouattara for 6.3
+
+Net cashflow of positive 0.6 for 1 transfer, first >0 in a while.
