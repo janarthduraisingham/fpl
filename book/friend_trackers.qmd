@@ -1,0 +1,39 @@
+# Friend Trackers {.unnumbered}
+
+- me: Actual score including C, VC, chips
+- average: posted GW average
+- initial 15: GW1 squad, including subs, excluding C, VC, chips
+
+## Jacquet Potatoes
+
+::: {.panel-tabset}
+
+### Weekly
+
+```{python}
+#| echo: false
+from fpl.points_tracker import points_tracker
+
+initial_pids_jp = ['1', '109',
+                           '175', '259', '423', '539', '469',
+                           '212', '13', '368', '426', '427',
+                           '165', '346', '411'
+                           ]
+
+points_tracker(initial_pids = initial_pids_jp,
+    filename = "points_tracker_jacquet_potatoes")
+```
+
+### Cumulative
+
+```{python}
+#| echo: false
+from fpl.points_tracker import points_tracker
+
+points_tracker(initial_pids = initial_pids_jp,
+    filename = "points_tracker_jacquet_potatoes",
+    cumulative=True)
+#points_tracker(gw=gw, cumulative = True)
+```
+
+:::

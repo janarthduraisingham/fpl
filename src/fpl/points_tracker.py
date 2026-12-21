@@ -4,9 +4,9 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 from fpl.player_data import initial_squad_tracker
 
-def points_tracker(gw, cumulative=False):
-    points = pd.read_csv(here('data/points_tracker.csv')).merge(
-        initial_squad_tracker()[['GW', 'total_points']],
+def points_tracker(initial_pids, filename = "points_tracker_jd", cumulative=False):
+    points = pd.read_csv(here('data/'+filename+'.csv')).merge(
+        initial_squad_tracker(initial_pids)[['GW', 'total_points']],
         left_on = "gw",
         right_on = "GW"
     ).rename(
@@ -18,11 +18,17 @@ def points_tracker(gw, cumulative=False):
         points['average'] = points['average'].cumsum()
         points['initial 15'] = points['initial 15'].cumsum()
 
-    points = points[points['gw']<=gw].melt(
-        id_vars = ['gw', 'GW'],
-        var_name= 'team',
-        value_name= 'points'
-    )
+    # points = points[points['gw']<=gw].melt(
+    #     id_vars = ['gw', 'GW'],
+    #     var_name= 'team',
+    #     value_name= 'points'
+    # )
+
+    points = points.melt(
+            id_vars = ['gw', 'GW'],
+            var_name= 'team',
+            value_name= 'points'
+        )
 
     sizes = {"me": 3,
              "average": 1,
@@ -32,9 +38,9 @@ def points_tracker(gw, cumulative=False):
                       sizes = sizes)
     
     if cumulative == False:
-        ax.set_ylim(0, 100)
-    else:
-        ax.set_ylim(0, 75*gw)
+        ax.set_ylim(0, 115)
+    #else:
+        #ax.set_ylim(0, 75*gw)
 
     plt.show()
     

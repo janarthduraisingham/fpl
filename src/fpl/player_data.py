@@ -121,21 +121,21 @@ def points(pid):
 
       return(df)
 
-def initial_squad_tracker():
+def initial_squad_tracker(initial_squad_pids):
 
      df = players()
 
-     initial_squad = ['Verbruggen', 'Leno',
-                      'Mitchell', 'Guéhi', 'Van Hecke', 'Tarkowski', 'N.Williams',
-                      'Szoboszlai', 'Rice', 'Anderson', 'Iwobi', 'Damsgaard',
-                      'Calvert-Lewin', 'Mateta', 'Welbeck'
-                      ]
+    #  initial_squad = ['Verbruggen', 'Leno',
+    #                   'Mitchell', 'Guéhi', 'Van Hecke', 'Tarkowski', 'N.Williams',
+    #                   'Szoboszlai', 'Rice', 'Anderson', 'Iwobi', 'Damsgaard',
+    #                   'Calvert-Lewin', 'Mateta', 'Welbeck'
+    #                   ]
 
-     initial_squad_pids = ['109', '250',
-                           '204', '388', '112', '229', '469',
-                           '368', '13', '481', '261', '96',
-                           '346', '223', '136'
-                           ]
+    #  initial_squad_pids = ['109', '250',
+    #                        '204', '388', '112', '229', '469',
+    #                        '368', '13', '481', '261', '96',
+    #                        '346', '223', '136'
+    #                        ]
 
      df = {pid:points(pid) for pid in initial_squad_pids}
      df = pd.concat(df.values(), ignore_index=True).merge(
@@ -155,5 +155,7 @@ def initial_squad_tracker():
 if __name__ == '__main__':
      print("running...")
      x = player_points()
-     print(x.loc[x['PID']==95][['PID', 'position_name', 'second_name', 'team_name']])
+     print(x.loc[x['web_name'].isin(['Haaland',
+                                     'Calvert-Lewin',
+                                     'João Pedro'])][['PID', 'position_name', 'second_name', 'team_name']])
      print("complete")
