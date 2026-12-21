@@ -10,9 +10,23 @@ This is my journey of playing FPL with 0 ball knowledge and a bit of Python know
 #| echo: false
 from fpl.points_tracker import points_tracker
 
-gw=15
+#gw=15
 
-points_tracker(gw=gw)
+#points_tracker(gw=gw)
+
+# initial_squad_jd = ['Verbruggen', 'Leno',
+#                       'Mitchell', 'Guéhi', 'Van Hecke', 'Tarkowski', 'N.Williams',
+#                       'Szoboszlai', 'Rice', 'Anderson', 'Iwobi', 'Damsgaard',
+#                       'Calvert-Lewin', 'Mateta', 'Welbeck'
+#                       ]
+
+initial_pids_jd = ['109', '250',
+                           '204', '388', '112', '229', '469',
+                           '368', '13', '481', '261', '96',
+                           '346', '223', '136'
+                           ]
+
+points_tracker(initial_pids = initial_pids_jd)
 ```
 
 ## Cumulative
@@ -21,7 +35,8 @@ points_tracker(gw=gw)
 #| echo: false
 from fpl.points_tracker import points_tracker
 
-points_tracker(gw=gw, cumulative = True)
+points_tracker(initial_pids = initial_pids_jd)
+#points_tracker(gw=gw, cumulative = True)
 ```
 
 :::
