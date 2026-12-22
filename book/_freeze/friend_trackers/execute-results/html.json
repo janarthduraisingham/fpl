@@ -2,7 +2,7 @@
   "hash": "6f04b90941e29d81e2955a41d99b8679",
   "result": {
     "engine": "jupyter",
-    "markdown": "# Friend Trackers {.unnumbered}\n\n- me: Actual score including C, VC, chips\n- average: posted GW average\n- initial 15: GW1 squad, including subs, excluding C, VC, chips\n\n## Jacquet Potatoes\n\n::: {.panel-tabset}\n\n### Weekly\n\n::: {#05e81245 .cell execution_count=1}\n\n::: {.cell-output .cell-output-display}\n![](friend_trackers_files/figure-html/cell-2-output-1.png){width=594 height=430}\n:::\n:::\n\n\n### Cumulative\n\n::: {#4329ebe2 .cell execution_count=2}\n\n::: {.cell-output .cell-output-display}\n![](friend_trackers_files/figure-html/cell-3-output-1.png){width=594 height=430}\n:::\n:::\n\n\n:::\n\n",
+    "markdown": "# Friend Trackers {.unnumbered}\n\n- me: Actual score including C, VC, chips\n- average: posted GW average\n- initial 15: GW1 squad, including subs, excluding C, VC, chips\n\n## Jacquet Potatoes\n\n::: {.panel-tabset}\n\n### Weekly\n\n::: {#034771e2 .cell execution_count=1}\n\n::: {.cell-output .cell-output-display}\n![](friend_trackers_files/figure-html/cell-2-output-1.png){width=594 height=430}\n:::\n:::\n\n\n### Cumulative\n\n::: {#143fc493 .cell execution_count=2}\n\n::: {.cell-output .cell-output-display}\n![](friend_trackers_files/figure-html/cell-3-output-1.png){width=594 height=430}\n:::\n:::\n\n\n:::\n\n",
     "supporting": [
       "friend_trackers_files"
     ],
