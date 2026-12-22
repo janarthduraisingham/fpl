@@ -14,8 +14,12 @@ In the meantime, we can see how our initial squad fares.
 ```{python}
 #| echo: false
 from fpl.points_tracker import points_tracker
-
-points_tracker(6)
+initial_pids_jd = ['109', '250',
+                           '204', '388', '112', '229', '469',
+                           '368', '13', '481', '261', '96',
+                           '346', '223', '136'
+                           ]
+points_tracker(cutoff=6, initial_pids=initial_pids_jd)
 ```
 
 Given my initial squad cost £86m, I expect it to underperform the average (hopefully only slightly). GW 2 was the only starkly different week to the average performance. I don't want to read too much into the performance of my initial squad during the burn-in period, but the graph is fun to look at.

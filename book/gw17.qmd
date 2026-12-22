@@ -1,0 +1,101 @@
+# GW 17 {.unnumbered}
+
+Same drill.
+
+## Ranking players by SMA(4) and EWMAC(0.5, 0.25)
+Let's get the players with the highest simple moving 4 week average, and consider buying those with large EWMAC(0.5, 0.25).
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+r = ewmac_all(gw=16)
+print(r.head(20).to_string(index=False))
+```
+
+Removing anyone with a negative EWMAC(0.5, 0.25)...
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['ewmac_0.5_0.25']>=0].head(20).to_string(index=False))
+```
+
+Now we'll look at our team
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['second_name'].isin(['Verbruggen',
+'Konsa Ngoyo',
+'van Hecke',
+'dos Santos Magalhães',
+'De Cuyper',
+'Szoboszlai',
+'Ouattara', #95
+'Manzambi',
+'Wirtz',
+'Jackson',
+'Leno',
+'de Lima Barbosa',
+'Damsgaard',
+'Calvert-Lewin',
+'Hill'])].to_string(index=False))
+```
+
+## Transfers
+
+Konsa for Hume?
+
+### Konsa
+
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=31, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Hume
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=534, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+Also want to check Evanilson and Mateta
+
+### Evanilson
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=79, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Mateta
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=223, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Barnes
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=453, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Summary
+
+- Sell Konsa for 4.6 and buy Barnes for 6.5
+
+Net cashflow of negative 2.4 for 1 transfer, quite expensive
