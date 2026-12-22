@@ -44,7 +44,7 @@ print(r[r['second_name'].isin(['Verbruggen',
 
 ## Transfers
 
-Konsa for Hume?
+Again I want to sell Konsa but no good defenders up for grab. Instead will look at Damsgaard for Barnes.
 
 ### Konsa
 
@@ -85,6 +85,15 @@ r = ewmac_ts(pid=223, short_alpha=0.5, long_alpha=0.25)
 r['plot']
 ```
 
+### Damsgaard
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=96, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
 ### Barnes
 ```{python}
 #| echo: false
@@ -96,6 +105,6 @@ r['plot']
 
 ### Summary
 
-- Sell Konsa for 4.6 and buy Barnes for 6.5
+- Sell Damsgaard for 5.2 and buy Barnes for 6.5
 
-Net cashflow of negative 2.4 for 1 transfer, quite expensive
+Net cashflow of negative 1.8 for 1 transfer, quite expensive
