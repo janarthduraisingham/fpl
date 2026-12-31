@@ -22,6 +22,8 @@ book:
     - gw15.qmd
     - gw16.qmd
     - gw17.qmd
+    - gw18.qmd
+    - gw19.qmd
     - friend_trackers.qmd
 
 bibliography: references.bib
