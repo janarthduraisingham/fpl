@@ -1,0 +1,71 @@
+# GW 19 {.unnumbered}
+
+Same drill.
+
+## Ranking players by SMA(4) and EWMAC(0.5, 0.25)
+Let's get the players with the highest simple moving 4 week average, and consider buying those with large EWMAC(0.5, 0.25).
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+r = ewmac_all(gw=18)
+print(r.head(20).to_string(index=False))
+```
+
+Removing anyone with a negative EWMAC(0.5, 0.25)...
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['ewmac_0.5_0.25']>=0].head(20).to_string(index=False))
+```
+
+Now we'll look at our team
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts, ewmac_all
+
+print(r[r['second_name'].isin(['Verbruggen',
+'Konsa Ngoyo',
+'van Hecke',
+'dos Santos Magalhães',
+'De Cuyper',
+'Szoboszlai',
+'Ouattara', #95
+'Manzambi',
+'Wirtz',
+'Jackson',
+'Leno',
+'de Lima Barbosa',
+'Barnes',
+'Calvert-Lewin',
+'Hill'])].to_string(index=False))
+```
+
+## Transfers
+
+Again I want to sell Konsa but no good defenders up for grab. Instead will look at Evanilson for Kostoulas.
+
+### Evanilson
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=79, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Kostoulas
+```{python}
+#| echo: false
+from fpl.ewmac import points_ts, ewmac_ts
+
+r = ewmac_ts(pid=138, short_alpha=0.5, long_alpha=0.25)
+r['plot']
+```
+
+### Summary
+
+- Sell Evanilson for 6.5 and buy Kostoulas for 5.4
+
+Net cashflow of positive 0.6 for 1 transfer - happy with this.
